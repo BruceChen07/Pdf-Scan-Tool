@@ -1,0 +1,22 @@
+# 核心OCR及布局分析工具
+mineru
+
+# 调试过程中解决"ModuleNotFoundError"所安装的依赖
+omegaconf
+shapely
+pyclipper
+ftfy
+transformers==4.44.2
+tokenizers==0.19.1
+ultralytics==8.3.74
+doclayout-yolo
+
+# PyTorch (CPU版本)
+# 注意: 建议根据您的硬件(CPU/GPU)从PyTorch官网获取最合适的安装命令
+# 例如，CPU版本可使用: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch
+
+# 常见的数据处理和图像库
+numpy
+opencv-python-headless
+Pillow
